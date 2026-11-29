@@ -1,12 +1,12 @@
 {
   "mode": "live",
   "source": "天天基金公开披露 · 东方财富行业分类",
-  "fetchedAt": "2026-11-29T08:46:23.186Z",
+  "fetchedAt": "2026-11-29T17:50:43.942Z",
   "latestDisclosure": "2026-09-30",
   "coverage": {
     "funds": 20,
-    "successfulRequests": 38,
-    "snapshots": 1243
+    "successfulRequests": 40,
+    "snapshots": 1299
   },
   "periods": [
     {
@@ -17,7 +17,7 @@
         {
           "code": "600519",
           "name": "贵州茅台",
-          "weight": 66.85,
+          "weight": 63.32,
           "funds": 7,
           "change": 0,
           "sector": "未分类"
@@ -41,7 +41,7 @@
         {
           "code": "600809",
           "name": "山西汾酒",
-          "weight": 39.27,
+          "weight": 32.58,
           "funds": 4,
           "change": 0,
           "sector": "未分类"
@@ -55,18 +55,18 @@
           "sector": "未分类"
         },
         {
-          "code": "000568",
-          "name": "泸州老窖",
-          "weight": 30.29,
-          "funds": 3,
-          "change": 0,
-          "sector": "未分类"
-        },
-        {
           "code": "688256",
           "name": "寒武纪",
           "weight": 26,
           "funds": 6,
+          "change": 0,
+          "sector": "未分类"
+        },
+        {
+          "code": "000568",
+          "name": "泸州老窖",
+          "weight": 25.3,
+          "funds": 3,
           "change": 0,
           "sector": "未分类"
         },
@@ -79,18 +79,10 @@
           "sector": "未分类"
         },
         {
-          "code": "000858",
-          "name": "五粮液",
-          "weight": 18.68,
-          "funds": 2,
-          "change": 0,
-          "sector": "未分类"
-        },
-        {
           "code": "300502",
           "name": "新易盛",
-          "weight": 18.59,
-          "funds": 4,
+          "weight": 20.92,
+          "funds": 5,
           "change": 0,
           "sector": "通信设备"
         },
@@ -159,18 +151,26 @@
           "sector": "未分类"
         },
         {
-          "code": "002027",
-          "name": "分众传媒",
-          "weight": 14.14,
-          "funds": 3,
-          "change": 0,
-          "sector": "未分类"
-        },
-        {
           "code": "688981",
           "name": "中芯国际",
           "weight": 13.44,
           "funds": 2,
+          "change": 0,
+          "sector": "未分类"
+        },
+        {
+          "code": "688347",
+          "name": "华虹宏力",
+          "weight": 13.12,
+          "funds": 2,
+          "change": 0,
+          "sector": "半导体"
+        },
+        {
+          "code": "002371",
+          "name": "北方华创",
+          "weight": 12.68,
+          "funds": 3,
           "change": 0,
           "sector": "未分类"
         }
@@ -184,7 +184,7 @@
         {
           "code": "600519",
           "name": "贵州茅台",
-          "weight": 66.85,
+          "weight": 63.32,
           "funds": 7,
           "change": 0,
           "sector": "未分类"
@@ -208,7 +208,7 @@
         {
           "code": "600809",
           "name": "山西汾酒",
-          "weight": 39.27,
+          "weight": 32.58,
           "funds": 4,
           "change": 0,
           "sector": "未分类"
@@ -222,18 +222,18 @@
           "sector": "未分类"
         },
         {
-          "code": "000568",
-          "name": "泸州老窖",
-          "weight": 30.29,
-          "funds": 3,
-          "change": 0,
-          "sector": "未分类"
-        },
-        {
           "code": "688256",
           "name": "寒武纪",
           "weight": 26,
           "funds": 6,
+          "change": 0,
+          "sector": "未分类"
+        },
+        {
+          "code": "000568",
+          "name": "泸州老窖",
+          "weight": 25.3,
+          "funds": 3,
           "change": 0,
           "sector": "未分类"
         },
@@ -246,18 +246,10 @@
           "sector": "未分类"
         },
         {
-          "code": "000858",
-          "name": "五粮液",
-          "weight": 18.68,
-          "funds": 2,
-          "change": 0,
-          "sector": "未分类"
-        },
-        {
           "code": "300502",
           "name": "新易盛",
-          "weight": 18.59,
-          "funds": 4,
+          "weight": 20.92,
+          "funds": 5,
           "change": 0,
           "sector": "通信设备"
         },
@@ -326,18 +318,26 @@
           "sector": "未分类"
         },
         {
-          "code": "002027",
-          "name": "分众传媒",
-          "weight": 14.14,
-          "funds": 3,
-          "change": 0,
-          "sector": "未分类"
-        },
-        {
           "code": "688981",
           "name": "中芯国际",
           "weight": 13.44,
           "funds": 2,
+          "change": 0,
+          "sector": "未分类"
+        },
+        {
+          "code": "688347",
+          "name": "华虹宏力",
+          "weight": 13.12,
+          "funds": 2,
+          "change": 0,
+          "sector": "半导体"
+        },
+        {
+          "code": "002371",
+          "name": "北方华创",
+          "weight": 12.68,
+          "funds": 3,
           "change": 0,
           "sector": "未分类"
         }
@@ -353,7 +353,7 @@
           "name": "药明康德",
           "weight": 44.38,
           "funds": 7,
-          "change": 21.6,
+          "change": 18.38,
           "sector": "未分类"
         },
         {
@@ -389,22 +389,6 @@
           "sector": "未分类"
         },
         {
-          "code": "300502",
-          "name": "新易盛",
-          "weight": 18.59,
-          "funds": 4,
-          "change": 13.7,
-          "sector": "通信设备"
-        },
-        {
-          "code": "002714",
-          "name": "牧原股份",
-          "weight": 12.29,
-          "funds": 3,
-          "change": 12.29,
-          "sector": "未分类"
-        },
-        {
           "code": "688536",
           "name": "思瑞浦",
           "weight": 12.23,
@@ -429,12 +413,28 @@
           "sector": "半导体"
         },
         {
+          "code": "002714",
+          "name": "牧原股份",
+          "weight": 12.29,
+          "funds": 3,
+          "change": 10.12,
+          "sector": "未分类"
+        },
+        {
           "code": "601918",
           "name": "新集能源",
           "weight": 9.22,
           "funds": 1,
           "change": 9.22,
           "sector": "未分类"
+        },
+        {
+          "code": "300502",
+          "name": "新易盛",
+          "weight": 20.92,
+          "funds": 5,
+          "change": 8.66,
+          "sector": "通信设备"
         },
         {
           "code": "002594",
