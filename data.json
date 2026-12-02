@@ -1,12 +1,12 @@
 {
   "mode": "live",
   "source": "天天基金公开披露 · 东方财富行业分类",
-  "fetchedAt": "2026-12-01T11:50:08.821Z",
+  "fetchedAt": "2026-12-02T10:52:10.893Z",
   "latestDisclosure": "2026-09-30",
   "coverage": {
     "funds": 20,
-    "successfulRequests": 35,
-    "snapshots": 1139
+    "successfulRequests": 37,
+    "snapshots": 1149
   },
   "periods": [
     {
@@ -17,7 +17,15 @@
         {
           "code": "600519",
           "name": "贵州茅台",
-          "weight": 60.16,
+          "weight": 63.32,
+          "funds": 7,
+          "change": 0,
+          "sector": "未分类"
+        },
+        {
+          "code": "603259",
+          "name": "药明康德",
+          "weight": 44.34,
           "funds": 7,
           "change": 0,
           "sector": "未分类"
@@ -25,39 +33,23 @@
         {
           "code": "000333",
           "name": "美的集团",
-          "weight": 39.55,
+          "weight": 42.36,
           "funds": 5,
-          "change": 0,
-          "sector": "未分类"
-        },
-        {
-          "code": "603259",
-          "name": "药明康德",
-          "weight": 39.29,
-          "funds": 6,
-          "change": 0,
-          "sector": "未分类"
-        },
-        {
-          "code": "300750",
-          "name": "宁德时代",
-          "weight": 38.57,
-          "funds": 6,
           "change": 0,
           "sector": "未分类"
         },
         {
           "code": "600809",
           "name": "山西汾酒",
-          "weight": 29.77,
+          "weight": 32.58,
           "funds": 4,
           "change": 0,
           "sector": "未分类"
         },
         {
-          "code": "300308",
-          "name": "中际旭创",
-          "weight": 29.13,
+          "code": "300750",
+          "name": "宁德时代",
+          "weight": 31.08,
           "funds": 5,
           "change": 0,
           "sector": "未分类"
@@ -65,7 +57,7 @@
         {
           "code": "002475",
           "name": "立讯精密",
-          "weight": 26.36,
+          "weight": 27.83,
           "funds": 5,
           "change": 0,
           "sector": "未分类"
@@ -73,55 +65,55 @@
         {
           "code": "000568",
           "name": "泸州老窖",
-          "weight": 24.46,
+          "weight": 25.3,
           "funds": 3,
-          "change": 0,
-          "sector": "未分类"
-        },
-        {
-          "code": "300502",
-          "name": "新易盛",
-          "weight": 22.73,
-          "funds": 5,
           "change": 0,
           "sector": "未分类"
         },
         {
           "code": "688256",
           "name": "寒武纪",
-          "weight": 22.46,
-          "funds": 5,
-          "change": 0,
-          "sector": "未分类"
-        },
-        {
-          "code": "000858",
-          "name": "五粮液",
-          "weight": 17.44,
-          "funds": 2,
+          "weight": 25.05,
+          "funds": 6,
           "change": 0,
           "sector": "未分类"
         },
         {
           "code": "688041",
           "name": "海光信息",
-          "weight": 16.46,
-          "funds": 4,
+          "weight": 19.83,
+          "funds": 5,
           "change": 0,
           "sector": "未分类"
         },
         {
-          "code": "000596",
-          "name": "古井贡酒",
-          "weight": 16.22,
-          "funds": 3,
+          "code": "300502",
+          "name": "新易盛",
+          "weight": 19.58,
+          "funds": 5,
           "change": 0,
           "sector": "未分类"
         },
         {
           "code": "601899",
           "name": "紫金矿业",
-          "weight": 16.03,
+          "weight": 18.16,
+          "funds": 3,
+          "change": 0,
+          "sector": "未分类"
+        },
+        {
+          "code": "000596",
+          "name": "古井贡酒",
+          "weight": 16.74,
+          "funds": 3,
+          "change": 0,
+          "sector": "未分类"
+        },
+        {
+          "code": "688825",
+          "name": "长鑫科技",
+          "weight": 16.56,
           "funds": 3,
           "change": 0,
           "sector": "未分类"
@@ -135,6 +127,22 @@
           "sector": "未分类"
         },
         {
+          "code": "688249",
+          "name": "晶合集成",
+          "weight": 14.82,
+          "funds": 3,
+          "change": 0,
+          "sector": "未分类"
+        },
+        {
+          "code": "300308",
+          "name": "中际旭创",
+          "weight": 14.4,
+          "funds": 3,
+          "change": 0,
+          "sector": "未分类"
+        },
+        {
           "code": "688981",
           "name": "中芯国际",
           "weight": 13.44,
@@ -143,33 +151,25 @@
           "sector": "未分类"
         },
         {
-          "code": "688825",
-          "name": "长鑫科技",
-          "weight": 13.11,
-          "funds": 2,
-          "change": 0,
-          "sector": "未分类"
-        },
-        {
-          "code": "688099",
-          "name": "晶晨股份",
-          "weight": 12.66,
-          "funds": 2,
-          "change": 0,
-          "sector": "未分类"
-        },
-        {
-          "code": "600160",
-          "name": "巨化股份",
-          "weight": 12.63,
-          "funds": 2,
-          "change": 0,
-          "sector": "未分类"
-        },
-        {
           "code": "600887",
           "name": "伊利股份",
           "weight": 12.62,
+          "funds": 2,
+          "change": 0,
+          "sector": "未分类"
+        },
+        {
+          "code": "300347",
+          "name": "泰格医药",
+          "weight": 12.4,
+          "funds": 2,
+          "change": 0,
+          "sector": "未分类"
+        },
+        {
+          "code": "688536",
+          "name": "思瑞浦",
+          "weight": 12.23,
           "funds": 2,
           "change": 0,
           "sector": "未分类"
@@ -184,7 +184,15 @@
         {
           "code": "600519",
           "name": "贵州茅台",
-          "weight": 60.16,
+          "weight": 63.32,
+          "funds": 7,
+          "change": 0,
+          "sector": "未分类"
+        },
+        {
+          "code": "603259",
+          "name": "药明康德",
+          "weight": 44.34,
           "funds": 7,
           "change": 0,
           "sector": "未分类"
@@ -192,39 +200,23 @@
         {
           "code": "000333",
           "name": "美的集团",
-          "weight": 39.55,
+          "weight": 42.36,
           "funds": 5,
-          "change": 0,
-          "sector": "未分类"
-        },
-        {
-          "code": "603259",
-          "name": "药明康德",
-          "weight": 39.29,
-          "funds": 6,
-          "change": 0,
-          "sector": "未分类"
-        },
-        {
-          "code": "300750",
-          "name": "宁德时代",
-          "weight": 38.57,
-          "funds": 6,
           "change": 0,
           "sector": "未分类"
         },
         {
           "code": "600809",
           "name": "山西汾酒",
-          "weight": 29.77,
+          "weight": 32.58,
           "funds": 4,
           "change": 0,
           "sector": "未分类"
         },
         {
-          "code": "300308",
-          "name": "中际旭创",
-          "weight": 29.13,
+          "code": "300750",
+          "name": "宁德时代",
+          "weight": 31.08,
           "funds": 5,
           "change": 0,
           "sector": "未分类"
@@ -232,7 +224,7 @@
         {
           "code": "002475",
           "name": "立讯精密",
-          "weight": 26.36,
+          "weight": 27.83,
           "funds": 5,
           "change": 0,
           "sector": "未分类"
@@ -240,55 +232,55 @@
         {
           "code": "000568",
           "name": "泸州老窖",
-          "weight": 24.46,
+          "weight": 25.3,
           "funds": 3,
-          "change": 0,
-          "sector": "未分类"
-        },
-        {
-          "code": "300502",
-          "name": "新易盛",
-          "weight": 22.73,
-          "funds": 5,
           "change": 0,
           "sector": "未分类"
         },
         {
           "code": "688256",
           "name": "寒武纪",
-          "weight": 22.46,
-          "funds": 5,
-          "change": 0,
-          "sector": "未分类"
-        },
-        {
-          "code": "000858",
-          "name": "五粮液",
-          "weight": 17.44,
-          "funds": 2,
+          "weight": 25.05,
+          "funds": 6,
           "change": 0,
           "sector": "未分类"
         },
         {
           "code": "688041",
           "name": "海光信息",
-          "weight": 16.46,
-          "funds": 4,
+          "weight": 19.83,
+          "funds": 5,
           "change": 0,
           "sector": "未分类"
         },
         {
-          "code": "000596",
-          "name": "古井贡酒",
-          "weight": 16.22,
-          "funds": 3,
+          "code": "300502",
+          "name": "新易盛",
+          "weight": 19.58,
+          "funds": 5,
           "change": 0,
           "sector": "未分类"
         },
         {
           "code": "601899",
           "name": "紫金矿业",
-          "weight": 16.03,
+          "weight": 18.16,
+          "funds": 3,
+          "change": 0,
+          "sector": "未分类"
+        },
+        {
+          "code": "000596",
+          "name": "古井贡酒",
+          "weight": 16.74,
+          "funds": 3,
+          "change": 0,
+          "sector": "未分类"
+        },
+        {
+          "code": "688825",
+          "name": "长鑫科技",
+          "weight": 16.56,
           "funds": 3,
           "change": 0,
           "sector": "未分类"
@@ -302,6 +294,22 @@
           "sector": "未分类"
         },
         {
+          "code": "688249",
+          "name": "晶合集成",
+          "weight": 14.82,
+          "funds": 3,
+          "change": 0,
+          "sector": "未分类"
+        },
+        {
+          "code": "300308",
+          "name": "中际旭创",
+          "weight": 14.4,
+          "funds": 3,
+          "change": 0,
+          "sector": "未分类"
+        },
+        {
           "code": "688981",
           "name": "中芯国际",
           "weight": 13.44,
@@ -310,33 +318,25 @@
           "sector": "未分类"
         },
         {
-          "code": "688825",
-          "name": "长鑫科技",
-          "weight": 13.11,
-          "funds": 2,
-          "change": 0,
-          "sector": "未分类"
-        },
-        {
-          "code": "688099",
-          "name": "晶晨股份",
-          "weight": 12.66,
-          "funds": 2,
-          "change": 0,
-          "sector": "未分类"
-        },
-        {
-          "code": "600160",
-          "name": "巨化股份",
-          "weight": 12.63,
-          "funds": 2,
-          "change": 0,
-          "sector": "未分类"
-        },
-        {
           "code": "600887",
           "name": "伊利股份",
           "weight": 12.62,
+          "funds": 2,
+          "change": 0,
+          "sector": "未分类"
+        },
+        {
+          "code": "300347",
+          "name": "泰格医药",
+          "weight": 12.4,
+          "funds": 2,
+          "change": 0,
+          "sector": "未分类"
+        },
+        {
+          "code": "688536",
+          "name": "思瑞浦",
+          "weight": 12.23,
           "funds": 2,
           "change": 0,
           "sector": "未分类"
@@ -351,9 +351,17 @@
         {
           "code": "603259",
           "name": "药明康德",
-          "weight": 39.29,
-          "funds": 6,
-          "change": 23.4,
+          "weight": 44.34,
+          "funds": 7,
+          "change": 24.03,
+          "sector": "未分类"
+        },
+        {
+          "code": "688825",
+          "name": "长鑫科技",
+          "weight": 16.56,
+          "funds": 3,
+          "change": 16.56,
           "sector": "未分类"
         },
         {
@@ -365,11 +373,19 @@
           "sector": "未分类"
         },
         {
-          "code": "688825",
-          "name": "长鑫科技",
-          "weight": 13.11,
-          "funds": 2,
-          "change": 13.11,
+          "code": "688249",
+          "name": "晶合集成",
+          "weight": 14.82,
+          "funds": 3,
+          "change": 14.82,
+          "sector": "未分类"
+        },
+        {
+          "code": "688256",
+          "name": "寒武纪",
+          "weight": 25.05,
+          "funds": 6,
+          "change": 12.81,
           "sector": "未分类"
         },
         {
@@ -381,35 +397,19 @@
           "sector": "未分类"
         },
         {
-          "code": "300502",
-          "name": "新易盛",
-          "weight": 22.73,
-          "funds": 5,
-          "change": 10.47,
+          "code": "601138",
+          "name": "工业富联",
+          "weight": 10.88,
+          "funds": 2,
+          "change": 10.88,
           "sector": "未分类"
         },
         {
-          "code": "688256",
-          "name": "寒武纪",
-          "weight": 22.46,
-          "funds": 5,
-          "change": 10.22,
-          "sector": "未分类"
-        },
-        {
-          "code": "300759",
-          "name": "康龙化成",
-          "weight": 10.06,
-          "funds": 1,
-          "change": 10.06,
-          "sector": "未分类"
-        },
-        {
-          "code": "002821",
-          "name": "凯莱英",
-          "weight": 9.83,
-          "funds": 1,
-          "change": 9.83,
+          "code": "600519",
+          "name": "贵州茅台",
+          "weight": 63.32,
+          "funds": 7,
+          "change": 9.97,
           "sector": "未分类"
         },
         {
@@ -421,14 +421,6 @@
           "sector": "未分类"
         },
         {
-          "code": "002422",
-          "name": "科伦药业",
-          "weight": 9.09,
-          "funds": 1,
-          "change": 9.09,
-          "sector": "未分类"
-        },
-        {
           "code": "002594",
           "name": "比亚迪",
           "weight": 8.64,
@@ -437,35 +429,19 @@
           "sector": "未分类"
         },
         {
-          "code": "000725",
-          "name": "京东方A",
-          "weight": 8.55,
-          "funds": 2,
-          "change": 8.55,
-          "sector": "未分类"
-        },
-        {
           "code": "002714",
           "name": "牧原股份",
           "weight": 10.64,
-          "funds": 3,
+          "funds": 2,
           "change": 8.47,
           "sector": "未分类"
         },
         {
-          "code": "600276",
-          "name": "恒瑞医药",
-          "weight": 8.16,
-          "funds": 1,
-          "change": 8.16,
-          "sector": "未分类"
-        },
-        {
-          "code": "688506",
-          "name": "百利天恒",
-          "weight": 7.72,
-          "funds": 1,
-          "change": 7.72,
+          "code": "688041",
+          "name": "海光信息",
+          "weight": 19.83,
+          "funds": 5,
+          "change": 7.91,
           "sector": "未分类"
         },
         {
@@ -477,11 +453,11 @@
           "sector": "未分类"
         },
         {
-          "code": "002653",
-          "name": "海思科",
-          "weight": 7.34,
-          "funds": 1,
-          "change": 7.34,
+          "code": "300502",
+          "name": "新易盛",
+          "weight": 19.58,
+          "funds": 5,
+          "change": 7.32,
           "sector": "未分类"
         },
         {
@@ -493,19 +469,43 @@
           "sector": "未分类"
         },
         {
-          "code": "300347",
-          "name": "泰格医药",
-          "weight": 6.81,
-          "funds": 1,
-          "change": 6.81,
-          "sector": "未分类"
-        },
-        {
           "code": "000423",
           "name": "东阿阿胶",
           "weight": 6.78,
           "funds": 1,
           "change": 6.78,
+          "sector": "未分类"
+        },
+        {
+          "code": "000725",
+          "name": "京东方A",
+          "weight": 6.7,
+          "funds": 1,
+          "change": 6.7,
+          "sector": "未分类"
+        },
+        {
+          "code": "002602",
+          "name": "世纪华通",
+          "weight": 6.39,
+          "funds": 1,
+          "change": 6.39,
+          "sector": "未分类"
+        },
+        {
+          "code": "688012",
+          "name": "中微公司",
+          "weight": 11.42,
+          "funds": 2,
+          "change": 6.26,
+          "sector": "未分类"
+        },
+        {
+          "code": "603129",
+          "name": "春风动力",
+          "weight": 6.09,
+          "funds": 1,
+          "change": 6.09,
           "sector": "未分类"
         }
       ]
