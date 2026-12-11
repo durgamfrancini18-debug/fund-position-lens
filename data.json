@@ -1,11 +1,11 @@
 {
   "mode": "live",
   "source": "天天基金公开披露 · 东方财富行业分类",
-  "fetchedAt": "2026-12-10T09:36:21.048Z",
+  "fetchedAt": "2026-12-11T03:26:23.209Z",
   "latestDisclosure": "2026-09-30",
   "coverage": {
     "funds": 20,
-    "successfulRequests": 38,
+    "successfulRequests": 40,
     "snapshots": 1239
   },
   "periods": [
@@ -17,7 +17,7 @@
         {
           "code": "600519",
           "name": "贵州茅台",
-          "weight": 62.45,
+          "weight": 63.32,
           "funds": 7,
           "change": 0,
           "sector": "未分类"
@@ -33,7 +33,7 @@
         {
           "code": "000333",
           "name": "美的集团",
-          "weight": 38.13,
+          "weight": 39.55,
           "funds": 5,
           "change": 0,
           "sector": "未分类"
@@ -49,7 +49,7 @@
         {
           "code": "300750",
           "name": "宁德时代",
-          "weight": 31.49,
+          "weight": 31.08,
           "funds": 5,
           "change": 0,
           "sector": "未分类"
@@ -184,7 +184,7 @@
         {
           "code": "600519",
           "name": "贵州茅台",
-          "weight": 62.45,
+          "weight": 63.32,
           "funds": 7,
           "change": 0,
           "sector": "未分类"
@@ -200,7 +200,7 @@
         {
           "code": "000333",
           "name": "美的集团",
-          "weight": 38.13,
+          "weight": 39.55,
           "funds": 5,
           "change": 0,
           "sector": "未分类"
@@ -216,7 +216,7 @@
         {
           "code": "300750",
           "name": "宁德时代",
-          "weight": 31.49,
+          "weight": 31.08,
           "funds": 5,
           "change": 0,
           "sector": "未分类"
@@ -353,7 +353,7 @@
           "name": "药明康德",
           "weight": 44.38,
           "funds": 7,
-          "change": 18.38,
+          "change": 21.69,
           "sector": "未分类"
         },
         {
@@ -410,6 +410,14 @@
           "weight": 15.57,
           "funds": 3,
           "change": 10.41,
+          "sector": "未分类"
+        },
+        {
+          "code": "600519",
+          "name": "贵州茅台",
+          "weight": 63.32,
+          "funds": 7,
+          "change": 10.12,
           "sector": "未分类"
         },
         {
@@ -498,14 +506,6 @@
           "weight": 6.09,
           "funds": 1,
           "change": 6.09,
-          "sector": "未分类"
-        },
-        {
-          "code": "688041",
-          "name": "海光信息",
-          "weight": 17.68,
-          "funds": 4,
-          "change": 5.76,
           "sector": "未分类"
         }
       ]
