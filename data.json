@@ -1,12 +1,12 @@
 {
   "mode": "live",
   "source": "天天基金公开披露 · 东方财富行业分类",
-  "fetchedAt": "2026-12-11T03:26:23.209Z",
+  "fetchedAt": "2026-12-13T02:53:59.623Z",
   "latestDisclosure": "2026-09-30",
   "coverage": {
     "funds": 20,
     "successfulRequests": 40,
-    "snapshots": 1239
+    "snapshots": 1299
   },
   "periods": [
     {
@@ -353,7 +353,7 @@
           "name": "药明康德",
           "weight": 44.38,
           "funds": 7,
-          "change": 21.69,
+          "change": 18.38,
           "sector": "未分类"
         },
         {
@@ -410,14 +410,6 @@
           "weight": 15.57,
           "funds": 3,
           "change": 10.41,
-          "sector": "未分类"
-        },
-        {
-          "code": "600519",
-          "name": "贵州茅台",
-          "weight": 63.32,
-          "funds": 7,
-          "change": 10.12,
           "sector": "未分类"
         },
         {
@@ -506,6 +498,14 @@
           "weight": 6.09,
           "funds": 1,
           "change": 6.09,
+          "sector": "未分类"
+        },
+        {
+          "code": "688041",
+          "name": "海光信息",
+          "weight": 17.68,
+          "funds": 4,
+          "change": 5.76,
           "sector": "未分类"
         }
       ]
