@@ -1,12 +1,12 @@
 {
   "mode": "live",
   "source": "天天基金公开披露 · 东方财富行业分类",
-  "fetchedAt": "2026-12-20T13:18:31.683Z",
+  "fetchedAt": "2026-12-20T18:22:12.029Z",
   "latestDisclosure": "2026-09-30",
   "coverage": {
     "funds": 20,
-    "successfulRequests": 36,
-    "snapshots": 1169
+    "successfulRequests": 40,
+    "snapshots": 1299
   },
   "periods": [
     {
@@ -87,17 +87,17 @@
           "sector": "未分类"
         },
         {
-          "code": "300308",
-          "name": "中际旭创",
-          "weight": 18.48,
-          "funds": 5,
+          "code": "688041",
+          "name": "海光信息",
+          "weight": 17.68,
+          "funds": 4,
           "change": 0,
           "sector": "未分类"
         },
         {
-          "code": "688041",
-          "name": "海光信息",
-          "weight": 17.68,
+          "code": "300308",
+          "name": "中际旭创",
+          "weight": 16.94,
           "funds": 4,
           "change": 0,
           "sector": "未分类"
@@ -127,6 +127,14 @@
           "sector": "未分类"
         },
         {
+          "code": "300661",
+          "name": "圣邦股份",
+          "weight": 15.62,
+          "funds": 3,
+          "change": 0,
+          "sector": "未分类"
+        },
+        {
           "code": "688012",
           "name": "中微公司",
           "weight": 15.57,
@@ -135,10 +143,10 @@
           "sector": "未分类"
         },
         {
-          "code": "300661",
-          "name": "圣邦股份",
-          "weight": 13.85,
-          "funds": 2,
+          "code": "688249",
+          "name": "晶合集成",
+          "weight": 14.82,
+          "funds": 3,
           "change": 0,
           "sector": "未分类"
         },
@@ -154,14 +162,6 @@
           "code": "688347",
           "name": "华虹宏力",
           "weight": 13.12,
-          "funds": 2,
-          "change": 0,
-          "sector": "未分类"
-        },
-        {
-          "code": "688249",
-          "name": "晶合集成",
-          "weight": 12.86,
           "funds": 2,
           "change": 0,
           "sector": "未分类"
@@ -254,17 +254,17 @@
           "sector": "未分类"
         },
         {
-          "code": "300308",
-          "name": "中际旭创",
-          "weight": 18.48,
-          "funds": 5,
+          "code": "688041",
+          "name": "海光信息",
+          "weight": 17.68,
+          "funds": 4,
           "change": 0,
           "sector": "未分类"
         },
         {
-          "code": "688041",
-          "name": "海光信息",
-          "weight": 17.68,
+          "code": "300308",
+          "name": "中际旭创",
+          "weight": 16.94,
           "funds": 4,
           "change": 0,
           "sector": "未分类"
@@ -294,6 +294,14 @@
           "sector": "未分类"
         },
         {
+          "code": "300661",
+          "name": "圣邦股份",
+          "weight": 15.62,
+          "funds": 3,
+          "change": 0,
+          "sector": "未分类"
+        },
+        {
           "code": "688012",
           "name": "中微公司",
           "weight": 15.57,
@@ -302,10 +310,10 @@
           "sector": "未分类"
         },
         {
-          "code": "300661",
-          "name": "圣邦股份",
-          "weight": 13.85,
-          "funds": 2,
+          "code": "688249",
+          "name": "晶合集成",
+          "weight": 14.82,
+          "funds": 3,
           "change": 0,
           "sector": "未分类"
         },
@@ -321,14 +329,6 @@
           "code": "688347",
           "name": "华虹宏力",
           "weight": 13.12,
-          "funds": 2,
-          "change": 0,
-          "sector": "未分类"
-        },
-        {
-          "code": "688249",
-          "name": "晶合集成",
-          "weight": 12.86,
           "funds": 2,
           "change": 0,
           "sector": "未分类"
@@ -353,7 +353,7 @@
           "name": "药明康德",
           "weight": 44.38,
           "funds": 7,
-          "change": 25.27,
+          "change": 18.38,
           "sector": "未分类"
         },
         {
@@ -365,19 +365,19 @@
           "sector": "未分类"
         },
         {
-          "code": "300502",
-          "name": "新易盛",
-          "weight": 20.92,
-          "funds": 5,
-          "change": 16.03,
+          "code": "300661",
+          "name": "圣邦股份",
+          "weight": 15.62,
+          "funds": 3,
+          "change": 15.62,
           "sector": "未分类"
         },
         {
-          "code": "300661",
-          "name": "圣邦股份",
-          "weight": 13.85,
-          "funds": 2,
-          "change": 13.85,
+          "code": "688249",
+          "name": "晶合集成",
+          "weight": 14.82,
+          "funds": 3,
+          "change": 14.82,
           "sector": "未分类"
         },
         {
@@ -389,19 +389,11 @@
           "sector": "未分类"
         },
         {
-          "code": "688249",
-          "name": "晶合集成",
-          "weight": 12.86,
+          "code": "688536",
+          "name": "思瑞浦",
+          "weight": 12.23,
           "funds": 2,
-          "change": 12.86,
-          "sector": "未分类"
-        },
-        {
-          "code": "002714",
-          "name": "牧原股份",
-          "weight": 12.29,
-          "funds": 3,
-          "change": 12.29,
+          "change": 12.23,
           "sector": "未分类"
         },
         {
@@ -421,11 +413,11 @@
           "sector": "未分类"
         },
         {
-          "code": "688536",
-          "name": "思瑞浦",
-          "weight": 9.94,
-          "funds": 1,
-          "change": 9.94,
+          "code": "002714",
+          "name": "牧原股份",
+          "weight": 12.29,
+          "funds": 3,
+          "change": 10.12,
           "sector": "未分类"
         },
         {
@@ -434,6 +426,14 @@
           "weight": 9.22,
           "funds": 1,
           "change": 9.22,
+          "sector": "未分类"
+        },
+        {
+          "code": "300502",
+          "name": "新易盛",
+          "weight": 20.92,
+          "funds": 5,
+          "change": 8.66,
           "sector": "未分类"
         },
         {
@@ -501,11 +501,11 @@
           "sector": "未分类"
         },
         {
-          "code": "603939",
-          "name": "益丰药房",
-          "weight": 5.91,
-          "funds": 1,
-          "change": 5.91,
+          "code": "688041",
+          "name": "海光信息",
+          "weight": 17.68,
+          "funds": 4,
+          "change": 5.76,
           "sector": "未分类"
         }
       ]
