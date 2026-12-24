@@ -1,12 +1,12 @@
 {
   "mode": "live",
   "source": "天天基金公开披露 · 东方财富行业分类",
-  "fetchedAt": "2026-12-24T10:22:37.511Z",
+  "fetchedAt": "2026-12-24T17:43:55.223Z",
   "latestDisclosure": "2026-09-30",
   "coverage": {
     "funds": 20,
     "successfulRequests": 40,
-    "snapshots": 1259
+    "snapshots": 1299
   },
   "periods": [
     {
@@ -453,22 +453,6 @@
           "sector": "未分类"
         },
         {
-          "code": "600519",
-          "name": "贵州茅台",
-          "weight": 63.32,
-          "funds": 7,
-          "change": 8.37,
-          "sector": "未分类"
-        },
-        {
-          "code": "000651",
-          "name": "格力电器",
-          "weight": 7.66,
-          "funds": 1,
-          "change": 7.66,
-          "sector": "未分类"
-        },
-        {
           "code": "600887",
           "name": "伊利股份",
           "weight": 12.62,
@@ -493,19 +477,35 @@
           "sector": "未分类"
         },
         {
-          "code": "600060",
-          "name": "海信视像",
-          "weight": 6.45,
-          "funds": 1,
-          "change": 6.45,
-          "sector": "未分类"
-        },
-        {
           "code": "002602",
           "name": "世纪华通",
           "weight": 6.39,
           "funds": 1,
           "change": 6.39,
+          "sector": "未分类"
+        },
+        {
+          "code": "300347",
+          "name": "泰格医药",
+          "weight": 12.67,
+          "funds": 2,
+          "change": 6.13,
+          "sector": "未分类"
+        },
+        {
+          "code": "603129",
+          "name": "春风动力",
+          "weight": 6.09,
+          "funds": 1,
+          "change": 6.09,
+          "sector": "未分类"
+        },
+        {
+          "code": "688041",
+          "name": "海光信息",
+          "weight": 17.68,
+          "funds": 4,
+          "change": 5.76,
           "sector": "未分类"
         }
       ]
