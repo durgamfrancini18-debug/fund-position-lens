@@ -1,12 +1,12 @@
 {
   "mode": "live",
   "source": "天天基金公开披露 · 东方财富行业分类",
-  "fetchedAt": "2026-12-27T23:53:06.680Z",
+  "fetchedAt": "2026-12-28T06:31:29.885Z",
   "latestDisclosure": "2026-09-30",
   "coverage": {
     "funds": 20,
     "successfulRequests": 40,
-    "snapshots": 1299
+    "snapshots": 1259
   },
   "periods": [
     {
@@ -353,7 +353,7 @@
           "name": "药明康德",
           "weight": 44.38,
           "funds": 7,
-          "change": 18.38,
+          "change": 28.49,
           "sector": "未分类"
         },
         {
@@ -389,6 +389,14 @@
           "sector": "未分类"
         },
         {
+          "code": "300347",
+          "name": "泰格医药",
+          "weight": 12.67,
+          "funds": 2,
+          "change": 12.67,
+          "sector": "未分类"
+        },
+        {
           "code": "688536",
           "name": "思瑞浦",
           "weight": 12.23,
@@ -421,11 +429,35 @@
           "sector": "未分类"
         },
         {
+          "code": "300759",
+          "name": "康龙化成",
+          "weight": 10.06,
+          "funds": 1,
+          "change": 10.06,
+          "sector": "未分类"
+        },
+        {
+          "code": "002821",
+          "name": "凯莱英",
+          "weight": 9.83,
+          "funds": 1,
+          "change": 9.83,
+          "sector": "未分类"
+        },
+        {
           "code": "601918",
           "name": "新集能源",
           "weight": 9.22,
           "funds": 1,
           "change": 9.22,
+          "sector": "未分类"
+        },
+        {
+          "code": "002422",
+          "name": "科伦药业",
+          "weight": 9.09,
+          "funds": 1,
+          "change": 9.09,
           "sector": "未分类"
         },
         {
@@ -453,59 +485,27 @@
           "sector": "未分类"
         },
         {
+          "code": "600276",
+          "name": "恒瑞医药",
+          "weight": 8.16,
+          "funds": 1,
+          "change": 8.16,
+          "sector": "未分类"
+        },
+        {
+          "code": "688506",
+          "name": "百利天恒",
+          "weight": 7.72,
+          "funds": 1,
+          "change": 7.72,
+          "sector": "未分类"
+        },
+        {
           "code": "600887",
           "name": "伊利股份",
           "weight": 12.62,
           "funds": 2,
           "change": 7.4,
-          "sector": "未分类"
-        },
-        {
-          "code": "002142",
-          "name": "宁波银行",
-          "weight": 7.08,
-          "funds": 1,
-          "change": 7.08,
-          "sector": "未分类"
-        },
-        {
-          "code": "000423",
-          "name": "东阿阿胶",
-          "weight": 6.78,
-          "funds": 1,
-          "change": 6.78,
-          "sector": "未分类"
-        },
-        {
-          "code": "002602",
-          "name": "世纪华通",
-          "weight": 6.39,
-          "funds": 1,
-          "change": 6.39,
-          "sector": "未分类"
-        },
-        {
-          "code": "300347",
-          "name": "泰格医药",
-          "weight": 12.67,
-          "funds": 2,
-          "change": 6.13,
-          "sector": "未分类"
-        },
-        {
-          "code": "603129",
-          "name": "春风动力",
-          "weight": 6.09,
-          "funds": 1,
-          "change": 6.09,
-          "sector": "未分类"
-        },
-        {
-          "code": "688041",
-          "name": "海光信息",
-          "weight": 17.68,
-          "funds": 4,
-          "change": 5.76,
           "sector": "未分类"
         }
       ]
