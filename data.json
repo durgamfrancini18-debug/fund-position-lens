@@ -1,11 +1,11 @@
 {
   "mode": "live",
   "source": "天天基金公开披露 · 东方财富行业分类",
-  "fetchedAt": "2027-01-01T00:34:24.115Z",
+  "fetchedAt": "2027-01-01T08:18:37.751Z",
   "latestDisclosure": "2026-09-30",
   "coverage": {
     "funds": 20,
-    "successfulRequests": 40,
+    "successfulRequests": 38,
     "snapshots": 561
   },
   "periods": [
